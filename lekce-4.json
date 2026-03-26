@@ -1,0 +1,34 @@
+{
+  "video": {
+    "id": 4,
+    "title": "4. lekce",
+    "youtubeId": "",
+    "duration": "1:34:29"
+  },
+  "summary": "Čtvrtý trénink je postaven na principech Muay Thai (umění osmi končetin). Začíná dynamickým rozehřátím s angličáky a posléze se rozebírají hlavně pokročilé úderové varianty loktů z obrany a utajený úder vnitřním loktem zezdola. Lekce dále zavádí techniku obloukových kolen a boční kop (sidekick). Cvičení je završeno kondičním tréninkem se židlí a metodickým zkoušením stojky na hlavě.",
+  "training": [
+    { "time": "8:01", "title": "Rozehřívací kondiční formát", "content": "Mix skippingu v mírném tempu s důrazem na propletené stínování vpřed do vzduchu. Mírné rozehřívací cvičení." },
+    { "time": "18:09", "title": "Sprint angličáků na probuzení", "content": "Dynamický blok krátkých sérií angličáků pro zvýšení intenzity a rychlého nabrání dechu." },
+    { "time": "22:28", "title": "Dlouhé tažné protahování celého těla", "content": "Klasická dynamická a statická sestava k důkladnému svalovému uvolnění. Zaklánění obratlů s hlubokým dýcháním." },
+    { "time": "42:00", "title": "Základní postoj a lokty z obrany", "content": "Tvorba loktů směřujících do obloučku s přední propnutou rukou, napodobující thajský klinč. Křížové lokty." },
+    { "time": "45:00", "title": "Loketní kombinace do tvaru X", "content": "Křížení horizontálního spodního vedení a druhého tlaku shora. Tvorba x-linií se skluzy loktů." },
+    { "time": "48:01", "title": "Tajný vnitřní loket ze spodu", "content": "Technika vnitřního loktu, u které dochází k propnutí lokte opačným směrem přímo vzhůru k bradě." },
+    { "time": "54:07", "title": "Technika napřímených kolen", "content": "Ostré nasazení vrženého kolene přímo do středu těla soupeře vodorovně kupředu, nikoliv jen vzhůru." },
+    { "time": "1:02:31", "title": "Nácvik sidekicku (bočního kopu)", "content": "Odmítaný, avšak účinný sidekick, vedený horizontálním propnutím se zaražením protivníka do defenzivy (přes židli)." },
+    { "time": "1:08:33", "title": "Práce se židlí (kompozice pro nohy)", "content": "Podlézací kočičí kliky, asistenční silová cvičení a protažení břišních rotací přes opěrné předloktí do lehu." },
+    { "time": "1:12:30", "title": "Cvičení stojky na hlavě", "content": "Technický základ pro stabilitu za využití 'třetího bodu' a dvou asistenčních záchytů - sestavení rovnostranného trojúhelníku." }
+  ],
+  "teorie": [
+    { "time": "5:08", "title": "Arzenál Muay Thai – Osm končetin", "content": "Hlavní náplní je rozvoj úderů nejen pěstmi a nohama, ale zapojení přesných zásahů loktů a protažených kolenových vpichů." },
+    { "time": "52:53", "title": "Udržení nečitelnosti postoje", "content": "Základním pravidlem obrany je nenechat ruku nebo tělo ve vyosení úderu, protože nepřítel pak vytuší otevřený kryt a příští pohyb." },
+    { "time": "1:01:51", "title": "Praktické výhody opomíjeného sidekicku", "content": "Ačkoliv v MMA nebývá tak oblíbený jako v čínských stylech, tvoří pevnou distanc a dokáže naplno zadržet silového protivníka." }
+  ],
+  "tips": [
+    { "time": "37:10", "title": "Loket jako obloukové obejití", "content": "Neúčinný je přímý sek se shora. Mnohem víc poškození vyvede loket vedený z boku v mírném oblouku jako obejití cizího předního krytu." },
+    { "time": "48:47", "title": "Směřování vnitřního loktu", "content": "Musí probudit propruženou ruku k rotaci dlaně nad sebe. Ideální pro rány zdola zezadu na krk z těsného uchycení u těla." },
+    { "time": "1:12:30", "title": "Základ pro balanc ve stojce", "content": "Váhu je nutné položit k rovině vzájemných ramen a obratlů; nikoliv na čelo. Vrchol hlavy slouží pouze jako opěrný tlumící bod do osy." }
+  ],
+  "wisdom": [
+    { "time": "3:53", "title": "Spolupráce se šampiony", "content": "Budování silné trenérské platformy s cílem překonat statický domácí 'online strop' a začlenit osobnosti domácí MMA scény k obohacení každé lekce." }
+  ]
+}

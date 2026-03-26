@@ -1,0 +1,34 @@
+{
+  "video": {
+    "id": 3,
+    "title": "3. lekce",
+    "youtubeId": "",
+    "duration": "1:37:30"
+  },
+  "summary": "Třetí online trénink zaměřený převážně na kroky s údery, sidestepy a přesnou techniku postojev, stejně jako trénink břišních a žeberních úderů. Trénink obsahuje dril rukou beze změny rozevření nohou v postoji a končí kondičním blokem na zemi (angličáky, kubánci, posilování ruce a nohy).",
+  "training": [
+    { "time": "7:57", "title": "Boxerský běh a skipping", "content": "Aktivní rozehřátí pomocí boxerského běhu na místě a následného skippingu as panáků (jumping jacks)." },
+    { "time": "9:43", "title": "Kubánci a angličáky", "content": "Leh na záda (kubánci, dotyky špiček), angličáky (kombinace z polohy klik a výskok) jako součást fyzického rozehřátí." },
+    { "time": "14:44", "title": "Základní protažení celého těla", "content": "Rotační a protahovací cviky - hlava do stran, ramena, kyčle, nohy v překážkovém sedu." },
+    { "time": "37:10", "title": "Práce nohou - pohyb v postoji", "content": "Posun vpřed a vzad beze změny šířky postoje - technika 'chůze po kolejích'. Nevytáčet při chůzi špičky." },
+    { "time": "43:40", "title": "Pohyb nohou spojený s úderem", "content": "Krok na stranu doplněný o direkt vzdálenější rukou, rotace." },
+    { "time": "45:11", "title": "Krok se sidestepem a hák", "content": "Během ústupu krokem proveden hákový úder z přední ruky za rotace vrchní nohy." },
+    { "time": "48:41", "title": "Údery ze sedu do žeber", "content": "Provádění úderů ve vymezené posílací poloze na břiše. Zafixuje zádové svalstvo a aktivuje trup." },
+    { "time": "1:01:24", "title": "Údery na spodní žebra - do tvaru X", "content": "Spodek, spodek, vršek, vršek. Cvičení cílené na kryt - podlomení soupeře na břiše, poté dokončení na hlavě." },
+    { "time": "1:07:25", "title": "Přípravné nácviky - Kopy a kolena", "content": "Tepnutí zadní nohou do front kicku s návratem a propnutým úderem." },
+    { "time": "1:12:31", "title": "Posilování pro zpevnění a angličáky", "content": "Kondiční část obsahuje cviky v podobě kliků, rotací, dynamické panáky a na konci 3 minuty čistých angličáků." }
+  ],
+  "teorie": [
+    { "time": "5:42", "title": "Zaměření na stabilitu nohou", "content": "Většina tréninku je věnována technice kroku s přesností dopadu rukou ve stejném okamžiku (footwork)." },
+    { "time": "37:28", "title": "Poloha loktů u žeber", "content": "Zadní lokty by měly během pohybu neustále chránit vlastní střed těla a neroztahovat se do stříšek." },
+    { "time": "42:07", "title": "Udržování šířky postoje za pohybu", "content": "V žádném případě nepřekračovat osu ani nepokládat jednu nohu před druhou - udržet prostorovou šířku kolejí." }
+  ],
+  "tips": [
+    { "time": "46:45", "title": "Hák a loket v rovině", "content": "Hák nenechávat spadnout dolů. Důležité je provádění v horizontální rovině pro účinek do správného místa a dobrý kryt." },
+    { "time": "58:40", "title": "Bohýbání ruky při direktu na trup", "content": "Při úderech do těla je třeba zápěstí lehce sklopit dovnitř do obloučku, jinak si ruku poškodíte nebezpečným zásahem." },
+    { "time": "1:34:23", "title": "Hluboký nádech po cvičení", "content": "Po tvrdém nasazení se musí zklidnit dýchání. Hluboký nádech nosem do břicha, podržet, pomalý výdech." }
+  ],
+  "wisdom": [
+    { "time": "5:08", "title": "Slib 'věrnost za věrnost'", "content": "Aplikace ctností do života, slib 'věrnost za věrnost' jako základ spojení pro klub a bojovníky." }
+  ]
+}

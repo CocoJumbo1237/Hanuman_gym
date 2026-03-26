@@ -1,0 +1,27 @@
+{
+  "video": {
+    "id": 2,
+    "title": "2. lekce",
+    "youtubeId": "",
+    "duration": "0:39:50"
+  },
+  "summary": "Druhý online trénink Hanuman Gym (původně 3. trénink). Trénink je zaměřen na plynulé uvolnění, boxerské stínování a dynamické protahování formou dlouhé rozcvičky. Khru zdůrazňuje uvolněnost těla a dýchání, přičemž na začátku děkuje všem, kteří klub podporují.",
+  "training": [
+    { "time": "6:47", "title": "Stínování - základní údery", "content": "Volné stínování pro zahřátí: přední direkt, přední hák, zadní direkt, zvedáky. Jen hra s rukama pro uvolnění a rozložení úderů." },
+    { "time": "8:26", "title": "Skipping a boxerský běh", "content": "Různá tempa poskoků a skippingu se změnami agresivity pro uvolnění horní části těla a aktivaci rychlého pohybu na špičkách." },
+    { "time": "12:54", "title": "Prodejchání a zklidnění", "content": "Snížení tempa, zaměření na hluboký nádech, zadržení dechu a pomalé vypouštění. Koncentrace a snížení tepu." },
+    { "time": "14:28", "title": "Protažení - krk a ramena", "content": "Prokružování hlavy do obou stran, kroužení ramen a rotace vršku těla. Volné záklony a předklony k protažení hrudníku a zad." },
+    { "time": "15:23", "title": "Protažení - bedra a trup", "content": "Kroužení boky se zaměřením na uvolnění oblasti pletence a zad. Jemné komíhání." },
+    { "time": "16:01", "title": "Protažení - dolní končetiny", "content": "Krouživé pohyby pro zahřátí kolen, přitahování těla ke kolenům v předklonu a snaha dotknout se zádů na zemi." }
+  ],
+  "teorie": [
+    { "time": "5:39", "title": "Struktura první části - stínování", "content": "Prvních pět kol po jedné minutě je věnováno stínování na uvolnění svalů. Není potřeba dělat složité uhýbání, stačí plynulé hýbání." }
+  ],
+  "tips": [
+    { "time": "6:03", "title": "Důraz na uvolněnost", "content": "Během stínování nesmí jít o maximální rychlost, ani silovost. Ruce se musí pouze rozehřát a připravit svaly na další zátěž." },
+    { "time": "14:12", "title": "Práce s dechem po intervalu", "content": "Technika dýchání pro regeneraci - hluboký nádech do břicha, podržet a nakonec zvolna vypustit dech." }
+  ],
+  "wisdom": [
+    { "time": "3:27", "title": "Podpora klubu a komunity", "content": "Slova vděku směrem k cvičencům a sledujícím, s prosbou o věrnost a podporu klubu ve složitých a nečekaných těžkých dobách." }
+  ]
+}
